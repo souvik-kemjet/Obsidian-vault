@@ -32,3 +32,11 @@ dotnet ef migrations add TouristPermits --project src/Kemjet.Ilp.DAL --startup-p
 
 dotnet ef migrations add InitialIdentity --project src/Kemjet.Ilp.DAL --startup-project src/Kemjet.Ilp.Api --output-dir Migrations
 ```
+
+```bash
+dotnet tool install --global dotnet-ef
+```
+
+```bash
+dotnet tool restore
+```
